@@ -1,0 +1,17 @@
+# Private financial data
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Editor settings
+.vscode/
